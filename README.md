@@ -15,13 +15,13 @@ Name, author, year, and purpose. Automatically. No manual work.
 ## Equation of the Day
 
 $$
-\large \nu_t = l_m^2 \left| \frac{\partial u}{\partial y} \right|
+\large i\frac{\partial \psi}{\partial t} + \frac{1}{2}\frac{\partial^2 \psi}{\partial x^2} + |\psi|^2\psi = 0
 $$
 
-Ludwig Prandtl - **Prandtl Mixing Length** (1925)
+Akira Hasegawa - **Nonlinear Schrödinger Equation (Rogue Waves)** (1973)
 
 > [!NOTE]
-> A model describing momentum transfer by turbulent Reynolds stresses within a Newtonian fluid boundary layer. [Read more](https://en.wikipedia.org/wiki/Mixing_length_model)
+> Used to model 'Rogue Waves'—massive, spontaneous ocean waves that can sink large ships. [Read more](https://en.wikipedia.org/wiki/Rogue_wave)
 
 
 
