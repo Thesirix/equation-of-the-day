@@ -15,13 +15,13 @@ Name, author, year, and purpose. Automatically. No manual work.
 ## Equation of the Day
 
 $$
-\large i\frac{\partial \psi}{\partial t} + \frac{1}{2}\frac{\partial^2 \psi}{\partial x^2} + |\psi|^2\psi = 0
+\large \int_{-\infty}^{\infty} |x(t)|^2 dt = \int_{-\infty}^{\infty} |X(f)|^2 df
 $$
 
-Akira Hasegawa - **Nonlinear Schrödinger Equation (Rogue Waves)** (1973)
+Marc-Antoine Parseval - **Parseval's Theorem** (1799)
 
 > [!NOTE]
-> Used to model 'Rogue Waves'—massive, spontaneous ocean waves that can sink large ships. [Read more](https://en.wikipedia.org/wiki/Rogue_wave)
+> Demonstrates the conservation of energy between the time domain and the frequency domain in Fourier transforms. [Read more](https://en.wikipedia.org/wiki/Parseval%27s_theorem)
 
 
 
