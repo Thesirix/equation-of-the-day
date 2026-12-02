@@ -15,13 +15,13 @@ Name, author, year, and purpose. Automatically. No manual work.
 ## Equation of the Day
 
 $$
-\large \int_{-\infty}^{\infty} |x(t)|^2 dt = \int_{-\infty}^{\infty} |X(f)|^2 df
+\large |\langle \mathbf{u}, \mathbf{v} \rangle|^2 \le \langle \mathbf{u}, \mathbf{u} \rangle \cdot \langle \mathbf{v}, \mathbf{v} \rangle
 $$
 
-Marc-Antoine Parseval - **Parseval's Theorem** (1799)
+Augustin-Louis Cauchy & Hermann Schwarz - **Cauchy-Schwarz Inequality** (1821)
 
 > [!NOTE]
-> Demonstrates the conservation of energy between the time domain and the frequency domain in Fourier transforms. [Read more](https://en.wikipedia.org/wiki/Parseval%27s_theorem)
+> An elementary inequality in inner product spaces, widely used in linear algebra and analysis. [Read more](https://en.wikipedia.org/wiki/Cauchy%E2%80%93Schwarz_inequality)
 
 
 
