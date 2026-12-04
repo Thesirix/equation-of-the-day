@@ -15,13 +15,13 @@ Name, author, year, and purpose. Automatically. No manual work.
 ## Equation of the Day
 
 $$
-\large |\langle \mathbf{u}, \mathbf{v} \rangle|^2 \le \langle \mathbf{u}, \mathbf{u} \rangle \cdot \langle \mathbf{v}, \mathbf{v} \rangle
+\large \langle n_i \rangle = \frac{1}{e^{(E_i - \mu)/k_B T} + 1}
 $$
 
-Augustin-Louis Cauchy & Hermann Schwarz - **Cauchy-Schwarz Inequality** (1821)
+Enrico Fermi & Paul Dirac - **Fermi-Dirac Distribution** (1926)
 
 > [!NOTE]
-> An elementary inequality in inner product spaces, widely used in linear algebra and analysis. [Read more](https://en.wikipedia.org/wiki/Cauchy%E2%80%93Schwarz_inequality)
+> Describes the distribution of particles over energy states in systems consisting of many identical fermions that obey the Pauli exclusion principle. [Read more](https://en.wikipedia.org/wiki/Fermi%E2%80%93Dirac_statistics)
 
 
 
