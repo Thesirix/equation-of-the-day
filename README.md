@@ -15,13 +15,13 @@ Name, author, year, and purpose. Automatically. No manual work.
 ## Equation of the Day
 
 $$
-\large \langle n_i \rangle = \frac{1}{e^{(E_i - \mu)/k_B T} + 1}
+\large \text{Nu} = \frac{h L}{k}
 $$
 
-Enrico Fermi & Paul Dirac - **Fermi-Dirac Distribution** (1926)
+Wilhelm Nusselt - **Nusselt Number** (1915)
 
 > [!NOTE]
-> Describes the distribution of particles over energy states in systems consisting of many identical fermions that obey the Pauli exclusion principle. [Read more](https://en.wikipedia.org/wiki/Fermi%E2%80%93Dirac_statistics)
+> The ratio of convective to conductive heat transfer across a boundary. [Read more](https://en.wikipedia.org/wiki/Nusselt_number)
 
 
 
