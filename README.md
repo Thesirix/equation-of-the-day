@@ -15,13 +15,13 @@ Name, author, year, and purpose. Automatically. No manual work.
 ## Equation of the Day
 
 $$
-\large \text{Nu} = \frac{h L}{k}
+\large \mathbf{F} = \frac{d\mathbf{p}}{dt} = m\mathbf{a}
 $$
 
-Wilhelm Nusselt - **Nusselt Number** (1915)
+Isaac Newton - **Newton's Second Law of Motion** (1687)
 
 > [!NOTE]
-> The ratio of convective to conductive heat transfer across a boundary. [Read more](https://en.wikipedia.org/wiki/Nusselt_number)
+> The rate of change of momentum of a body over time is directly proportional to the force applied. [Read more](https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion)
 
 
 
