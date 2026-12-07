@@ -15,13 +15,13 @@ Name, author, year, and purpose. Automatically. No manual work.
 ## Equation of the Day
 
 $$
-\large \mathbf{F} = \frac{d\mathbf{p}}{dt} = m\mathbf{a}
+\large \frac{dP}{dr} = -\frac{G}{r^2} \left(\rho + \frac{P}{c^2}\right) \left(m + \frac{4\pi r^3 P}{c^2}\right) \left(1 - \frac{2Gm}{rc^2}\right)^{-1}
 $$
 
-Isaac Newton - **Newton's Second Law of Motion** (1687)
+Richard Tolman, J. Robert Oppenheimer & George Volkoff - **Tolman-Oppenheimer-Volkoff Equation** (1939)
 
 > [!NOTE]
-> The rate of change of momentum of a body over time is directly proportional to the force applied. [Read more](https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion)
+> Constrains the structure of a spherically symmetric body of isotropic material which is in static gravitational equilibrium, like a neutron star. [Read more](https://en.wikipedia.org/wiki/Tolman%E2%80%93Oppenheimer%E2%80%93Volkoff_equation)
 
 
 
