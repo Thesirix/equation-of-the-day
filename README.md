@@ -15,13 +15,13 @@ Name, author, year, and purpose. Automatically. No manual work.
 ## Equation of the Day
 
 $$
-\large J = \frac{4}{9} \varepsilon_0 \sqrt{\frac{2e}{m}} \frac{V^{3/2}}{d^2}
+\large p = k \ln\left(\frac{S}{S_0}\right)
 $$
 
-Clement Dixon Child & Irving Langmuir - **Child-Langmuir Law** (1911)
+Ernst Heinrich Weber & Gustav Fechner - **Weber-Fechner Law** (1860)
 
 > [!NOTE]
-> Gives the maximum space-charge-limited current in a vacuum diode. [Read more](https://en.wikipedia.org/wiki/Space_charge#Child's_law)
+> A fundamental law in psychophysics quantifying the perception of change in a given stimulus (sound, light, weight). [Read more](https://en.wikipedia.org/wiki/Weber%E2%80%93Fechner_law)
 
 
 
