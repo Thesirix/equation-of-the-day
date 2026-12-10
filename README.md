@@ -15,13 +15,13 @@ Name, author, year, and purpose. Automatically. No manual work.
 ## Equation of the Day
 
 $$
-\large p = k \ln\left(\frac{S}{S_0}\right)
+\large (p-1)! \equiv -1 \pmod p
 $$
 
-Ernst Heinrich Weber & Gustav Fechner - **Weber-Fechner Law** (1860)
+John Wilson - **Wilson's Theorem** (1770)
 
 > [!NOTE]
-> A fundamental law in psychophysics quantifying the perception of change in a given stimulus (sound, light, weight). [Read more](https://en.wikipedia.org/wiki/Weber%E2%80%93Fechner_law)
+> States that a natural number p > 1 is a prime number if and only if the product of all the positive integers less than p is one less than a multiple of p. [Read more](https://en.wikipedia.org/wiki/Wilson%27s_theorem)
 
 
 
