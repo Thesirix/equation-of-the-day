@@ -15,13 +15,13 @@ Name, author, year, and purpose. Automatically. No manual work.
 ## Equation of the Day
 
 $$
-\large (p-1)! \equiv -1 \pmod p
+\large \nabla^2 \mathbf{B} = \frac{\mathbf{B}}{\lambda_L^2}
 $$
 
-John Wilson - **Wilson's Theorem** (1770)
+Fritz London & Heinz London - **London Equation (Meissner Effect)** (1935)
 
 > [!NOTE]
-> States that a natural number p > 1 is a prime number if and only if the product of all the positive integers less than p is one less than a multiple of p. [Read more](https://en.wikipedia.org/wiki/Wilson%27s_theorem)
+> Describes the rapid decay of a magnetic field inside a superconductor, mathematically explaining the Meissner effect. [Read more](https://en.wikipedia.org/wiki/London_equations)
 
 
 
