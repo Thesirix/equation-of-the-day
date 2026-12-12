@@ -15,13 +15,13 @@ Name, author, year, and purpose. Automatically. No manual work.
 ## Equation of the Day
 
 $$
-\large \nabla^2 \mathbf{B} = \frac{\mathbf{B}}{\lambda_L^2}
+\large F_m(x) = F_{m-1}(x) + \arg\min_h \sum_{i=1}^n L(y_i, F_{m-1}(x_i) + h(x_i))
 $$
 
-Fritz London & Heinz London - **London Equation (Meissner Effect)** (1935)
+Jerome H. Friedman - **Gradient Boosting Step** (1999)
 
 > [!NOTE]
-> Describes the rapid decay of a magnetic field inside a superconductor, mathematically explaining the Meissner effect. [Read more](https://en.wikipedia.org/wiki/London_equations)
+> The sequential update step in gradient boosting, adding weak learners to create a strong predictive model. [Read more](https://en.wikipedia.org/wiki/Gradient_boosting)
 
 
 
