@@ -15,13 +15,13 @@ Name, author, year, and purpose. Automatically. No manual work.
 ## Equation of the Day
 
 $$
-\large F_m(x) = F_{m-1}(x) + \arg\min_h \sum_{i=1}^n L(y_i, F_{m-1}(x_i) + h(x_i))
+\large C = \frac{u \Delta t}{\Delta x} \le C_{\max}
 $$
 
-Jerome H. Friedman - **Gradient Boosting Step** (1999)
+Richard Courant, Kurt Friedrichs & Hans Lewy - **Courant-Friedrichs-Lewy Condition (CFL)** (1928)
 
 > [!NOTE]
-> The sequential update step in gradient boosting, adding weak learners to create a strong predictive model. [Read more](https://en.wikipedia.org/wiki/Gradient_boosting)
+> A necessary condition for convergence while solving certain partial differential equations numerically. [Read more](https://en.wikipedia.org/wiki/Courant%E2%80%93Friedrichs%E2%80%93Lewy_condition)
 
 
 
