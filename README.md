@@ -15,13 +15,13 @@ Name, author, year, and purpose. Automatically. No manual work.
 ## Equation of the Day
 
 $$
-\large V_{bad} > V_{good} \implies \text{hoarding}
+\large \frac{P_r}{P_t} = G_t G_r \left( \frac{\lambda}{4\pi R} \right)^2
 $$
 
-Sir Thomas Gresham - **Gresham's Law** (1560)
+Harald T. Friis - **Friis Transmission Equation** (1946)
 
 > [!NOTE]
-> The principle that 'bad money drives out good' in a system where two types of currency are in circulation. [Read more](https://en.wikipedia.org/wiki/Gresham%27s_law)
+> Used in telecommunications engineering to calculate the power received from one antenna (with ideal line-of-sight) to another. [Read more](https://en.wikipedia.org/wiki/Friis_transmission_equation)
 
 
 
