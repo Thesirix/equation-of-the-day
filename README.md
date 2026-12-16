@@ -15,13 +15,13 @@ Name, author, year, and purpose. Automatically. No manual work.
 ## Equation of the Day
 
 $$
-\large \frac{P_r}{P_t} = G_t G_r \left( \frac{\lambda}{4\pi R} \right)^2
+\large P_r = \frac{P_t G_t G_r \lambda^2 \sigma}{(4\pi)^3 R^4}
 $$
 
-Harald T. Friis - **Friis Transmission Equation** (1946)
+WWII Scientists - **Radar Equation** (1940)
 
 > [!NOTE]
-> Used in telecommunications engineering to calculate the power received from one antenna (with ideal line-of-sight) to another. [Read more](https://en.wikipedia.org/wiki/Friis_transmission_equation)
+> Relates the expected receive power to the transmitted power, antenna gains, range, and scattering cross-section of a target. [Read more](https://en.wikipedia.org/wiki/Radar_equation)
 
 
 
