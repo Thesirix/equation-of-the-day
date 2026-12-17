@@ -15,13 +15,13 @@ Name, author, year, and purpose. Automatically. No manual work.
 ## Equation of the Day
 
 $$
-\large P_r = \frac{P_t G_t G_r \lambda^2 \sigma}{(4\pi)^3 R^4}
+\large 2 n d \cos(\theta_2) = m \lambda
 $$
 
-WWII Scientists - **Radar Equation** (1940)
+Thomas Young - **Thin Film Interference (Constructive)** (1801)
 
 > [!NOTE]
-> Relates the expected receive power to the transmitted power, antenna gains, range, and scattering cross-section of a target. [Read more](https://en.wikipedia.org/wiki/Radar_equation)
+> Determines the condition for constructive interference of light waves reflecting off the upper and lower boundaries of a thin film. [Read more](https://en.wikipedia.org/wiki/Thin-film_interference)
 
 
 
