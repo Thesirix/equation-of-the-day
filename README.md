@@ -15,13 +15,13 @@ Name, author, year, and purpose. Automatically. No manual work.
 ## Equation of the Day
 
 $$
-\large 2 n d \cos(\theta_2) = m \lambda
+\large \theta_{j} := \theta_{j} - \alpha \frac{\partial}{\partial \theta_j} J(\theta_0, \theta_1)
 $$
 
-Thomas Young - **Thin Film Interference (Constructive)** (1801)
+Augustin-Louis Cauchy - **Gradient Descent Update** (1847)
 
 > [!NOTE]
-> Determines the condition for constructive interference of light waves reflecting off the upper and lower boundaries of a thin film. [Read more](https://en.wikipedia.org/wiki/Thin-film_interference)
+> The optimization algorithm used to train almost all machine learning models by minimizing the cost function. [Read more](https://en.wikipedia.org/wiki/Gradient_descent)
 
 
 
