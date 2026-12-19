@@ -15,13 +15,13 @@ Name, author, year, and purpose. Automatically. No manual work.
 ## Equation of the Day
 
 $$
-\large \theta_{j} := \theta_{j} - \alpha \frac{\partial}{\partial \theta_j} J(\theta_0, \theta_1)
+\large PR(A) = \frac{1-d}{N} + d \sum_{i=1}^n \frac{PR(T_i)}{C(T_i)}
 $$
 
-Augustin-Louis Cauchy - **Gradient Descent Update** (1847)
+Larry Page & Sergey Brin - **PageRank Algorithm** (1998)
 
 > [!NOTE]
-> The optimization algorithm used to train almost all machine learning models by minimizing the cost function. [Read more](https://en.wikipedia.org/wiki/Gradient_descent)
+> The original algorithm used by Google Search to rank web pages in their search engine results. [Read more](https://en.wikipedia.org/wiki/PageRank)
 
 
 
