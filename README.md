@@ -15,13 +15,13 @@ Name, author, year, and purpose. Automatically. No manual work.
 ## Equation of the Day
 
 $$
-\large PR(A) = \frac{1-d}{N} + d \sum_{i=1}^n \frac{PR(T_i)}{C(T_i)}
+\large \int_{-\infty}^{\infty} |x(t)|^2 dt = \int_{-\infty}^{\infty} |X(f)|^2 df
 $$
 
-Larry Page & Sergey Brin - **PageRank Algorithm** (1998)
+Marc-Antoine Parseval - **Parseval's Theorem** (1799)
 
 > [!NOTE]
-> The original algorithm used by Google Search to rank web pages in their search engine results. [Read more](https://en.wikipedia.org/wiki/PageRank)
+> Demonstrates the conservation of energy between the time domain and the frequency domain in Fourier transforms. [Read more](https://en.wikipedia.org/wiki/Parseval%27s_theorem)
 
 
 
