@@ -15,13 +15,13 @@ Name, author, year, and purpose. Automatically. No manual work.
 ## Equation of the Day
 
 $$
-\large \int_{-\infty}^{\infty} |x(t)|^2 dt = \int_{-\infty}^{\infty} |X(f)|^2 df
+\large E^2 = (pc)^2 + (m_0 c^2)^2
 $$
 
-Marc-Antoine Parseval - **Parseval's Theorem** (1799)
+Albert Einstein - **Energy-Momentum Relation** (1905)
 
 > [!NOTE]
-> Demonstrates the conservation of energy between the time domain and the frequency domain in Fourier transforms. [Read more](https://en.wikipedia.org/wiki/Parseval%27s_theorem)
+> The relativistic equation relating the total energy, invariant mass, and momentum of a particle. [Read more](https://en.wikipedia.org/wiki/Energy%E2%80%93momentum_relation)
 
 
 
