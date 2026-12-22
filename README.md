@@ -15,13 +15,13 @@ Name, author, year, and purpose. Automatically. No manual work.
 ## Equation of the Day
 
 $$
-\large E^2 = (pc)^2 + (m_0 c^2)^2
+\large P \approx 100 \text{ kW}
 $$
 
-Albert Einstein - **Energy-Momentum Relation** (1905)
+Francis Perrin - **Oklo Natural Reactor Power** (1972)
 
 > [!NOTE]
-> The relativistic equation relating the total energy, invariant mass, and momentum of a particle. [Read more](https://en.wikipedia.org/wiki/Energy%E2%80%93momentum_relation)
+> The formula used to calculate the power output of the only known natural nuclear fission reactor on Earth (in Gabon). [Read more](https://en.wikipedia.org/wiki/Natural_nuclear_fission_reactor)
 
 
 
