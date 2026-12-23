@@ -15,13 +15,13 @@ Name, author, year, and purpose. Automatically. No manual work.
 ## Equation of the Day
 
 $$
-\large P \approx 100 \text{ kW}
+\large \alpha = \frac{e^2}{4\pi \varepsilon_0 \hbar c}
 $$
 
-Francis Perrin - **Oklo Natural Reactor Power** (1972)
+Arnold Sommerfeld - **Fine-Structure Constant** (1916)
 
 > [!NOTE]
-> The formula used to calculate the power output of the only known natural nuclear fission reactor on Earth (in Gabon). [Read more](https://en.wikipedia.org/wiki/Natural_nuclear_fission_reactor)
+> A fundamental physical constant characterizing the strength of the electromagnetic interaction between elementary charged particles. [Read more](https://en.wikipedia.org/wiki/Fine-structure_constant)
 
 
 
