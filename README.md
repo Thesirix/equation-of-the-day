@@ -15,13 +15,13 @@ Name, author, year, and purpose. Automatically. No manual work.
 ## Equation of the Day
 
 $$
-\large \alpha = \frac{e^2}{4\pi \varepsilon_0 \hbar c}
+\large C = B \log_2 \left(1 + \frac{S}{N}\right)
 $$
 
-Arnold Sommerfeld - **Fine-Structure Constant** (1916)
+Claude Shannon & Ralph Hartley - **Shannon-Hartley Theorem** (1948)
 
 > [!NOTE]
-> A fundamental physical constant characterizing the strength of the electromagnetic interaction between elementary charged particles. [Read more](https://en.wikipedia.org/wiki/Fine-structure_constant)
+> Tells the maximum rate at which information can be transmitted over a communications channel of a specified bandwidth in the presence of noise. [Read more](https://en.wikipedia.org/wiki/Shannon%E2%80%93Hartley_theorem)
 
 
 
