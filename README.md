@@ -15,13 +15,13 @@ Name, author, year, and purpose. Automatically. No manual work.
 ## Equation of the Day
 
 $$
-\large C = B \log_2 \left(1 + \frac{S}{N}\right)
+\large m \frac{dv}{dt} = -\gamma v + \eta(t)
 $$
 
-Claude Shannon & Ralph Hartley - **Shannon-Hartley Theorem** (1948)
+Paul Langevin - **Langevin Equation** (1908)
 
 > [!NOTE]
-> Tells the maximum rate at which information can be transmitted over a communications channel of a specified bandwidth in the presence of noise. [Read more](https://en.wikipedia.org/wiki/Shannon%E2%80%93Hartley_theorem)
+> A stochastic differential equation describing the time evolution of a subset of the degrees of freedom, famously used for Brownian motion. [Read more](https://en.wikipedia.org/wiki/Langevin_equation)
 
 
 
