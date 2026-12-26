@@ -15,13 +15,13 @@ Name, author, year, and purpose. Automatically. No manual work.
 ## Equation of the Day
 
 $$
-\large m \frac{dv}{dt} = -\gamma v + \eta(t)
+\large f_s \ge 2 B
 $$
 
-Paul Langevin - **Langevin Equation** (1908)
+Harry Nyquist & Claude Shannon - **Nyquist-Shannon Sampling Theorem** (1928)
 
 > [!NOTE]
-> A stochastic differential equation describing the time evolution of a subset of the degrees of freedom, famously used for Brownian motion. [Read more](https://en.wikipedia.org/wiki/Langevin_equation)
+> Establishes a sufficient condition for a sample rate that permits a discrete sequence of samples to capture all the information from a continuous-time signal. [Read more](https://en.wikipedia.org/wiki/Nyquist%E2%80%93Shannon_sampling_theorem)
 
 
 
