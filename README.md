@@ -15,13 +15,13 @@ Name, author, year, and purpose. Automatically. No manual work.
 ## Equation of the Day
 
 $$
-\large f_s \ge 2 B
+\large \Psi_{\text{total}} \approx \psi_{\text{electronic}}(\mathbf{r}; \mathbf{R}) \times \phi_{\text{nuclear}}(\mathbf{R})
 $$
 
-Harry Nyquist & Claude Shannon - **Nyquist-Shannon Sampling Theorem** (1928)
+Max Born & J. Robert Oppenheimer - **Born-Oppenheimer Approximation** (1927)
 
 > [!NOTE]
-> Establishes a sufficient condition for a sample rate that permits a discrete sequence of samples to capture all the information from a continuous-time signal. [Read more](https://en.wikipedia.org/wiki/Nyquist%E2%80%93Shannon_sampling_theorem)
+> The assumption that the motion of atomic nuclei and electrons in a molecule can be separated due to their immense mass difference. [Read more](https://en.wikipedia.org/wiki/Born%E2%80%93Oppenheimer_approximation)
 
 
 
