@@ -15,13 +15,13 @@ Name, author, year, and purpose. Automatically. No manual work.
 ## Equation of the Day
 
 $$
-\large \Psi_{\text{total}} \approx \psi_{\text{electronic}}(\mathbf{r}; \mathbf{R}) \times \phi_{\text{nuclear}}(\mathbf{R})
+\large \Delta t' = \frac{\Delta t}{\sqrt{1 - \frac{v^2}{c^2}}}
 $$
 
-Max Born & J. Robert Oppenheimer - **Born-Oppenheimer Approximation** (1927)
+Albert Einstein - **Time Dilation** (1905)
 
 > [!NOTE]
-> The assumption that the motion of atomic nuclei and electrons in a molecule can be separated due to their immense mass difference. [Read more](https://en.wikipedia.org/wiki/Born%E2%80%93Oppenheimer_approximation)
+> The difference in the elapsed time measured by two clocks, due to a relative velocity between them. [Read more](https://en.wikipedia.org/wiki/Time_dilation)
 
 
 
