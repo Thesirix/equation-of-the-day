@@ -15,13 +15,13 @@ Name, author, year, and purpose. Automatically. No manual work.
 ## Equation of the Day
 
 $$
-\large \Delta t' = \frac{\Delta t}{\sqrt{1 - \frac{v^2}{c^2}}}
+\large v_f = v_e \ln \frac{m_0}{m_f} - g t \sin \theta
 $$
 
-Albert Einstein - **Time Dilation** (1905)
+Konstantin Tsiolkovsky - **Ideal Rocket Velocity (with Gravity)** (1903)
 
 > [!NOTE]
-> The difference in the elapsed time measured by two clocks, due to a relative velocity between them. [Read more](https://en.wikipedia.org/wiki/Time_dilation)
+> An extension of the rocket equation that accounts for gravity losses during the climb. [Read more](https://en.wikipedia.org/wiki/Tsiolkovsky_rocket_equation)
 
 
 
