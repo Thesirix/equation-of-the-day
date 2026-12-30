@@ -15,13 +15,13 @@ Name, author, year, and purpose. Automatically. No manual work.
 ## Equation of the Day
 
 $$
-\large v_f = v_e \ln \frac{m_0}{m_f} - g t \sin \theta
+\large D_{KL}(P || Q) = \sum_{x\in\mathcal{X}} P(x) \log\left(\frac{P(x)}{Q(x)}\right)
 $$
 
-Konstantin Tsiolkovsky - **Ideal Rocket Velocity (with Gravity)** (1903)
+Solomon Kullback & Richard Leibler - **Kullback-Leibler Divergence** (1951)
 
 > [!NOTE]
-> An extension of the rocket equation that accounts for gravity losses during the climb. [Read more](https://en.wikipedia.org/wiki/Tsiolkovsky_rocket_equation)
+> A measure of how one probability distribution diverges from a second, expected probability distribution. [Read more](https://en.wikipedia.org/wiki/Kullback%E2%80%93Leibler_divergence)
 
 
 
