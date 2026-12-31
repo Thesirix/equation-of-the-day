@@ -15,13 +15,13 @@ Name, author, year, and purpose. Automatically. No manual work.
 ## Equation of the Day
 
 $$
-\large D_{KL}(P || Q) = \sum_{x\in\mathcal{X}} P(x) \log\left(\frac{P(x)}{Q(x)}\right)
+\large F_m(x) = F_{m-1}(x) + \arg\min_h \sum_{i=1}^n L(y_i, F_{m-1}(x_i) + h(x_i))
 $$
 
-Solomon Kullback & Richard Leibler - **Kullback-Leibler Divergence** (1951)
+Jerome H. Friedman - **Gradient Boosting Step** (1999)
 
 > [!NOTE]
-> A measure of how one probability distribution diverges from a second, expected probability distribution. [Read more](https://en.wikipedia.org/wiki/Kullback%E2%80%93Leibler_divergence)
+> The sequential update step in gradient boosting, adding weak learners to create a strong predictive model. [Read more](https://en.wikipedia.org/wiki/Gradient_boosting)
 
 
 
