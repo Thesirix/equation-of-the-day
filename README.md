@@ -15,13 +15,13 @@ Name, author, year, and purpose. Automatically. No manual work.
 ## Equation of the Day
 
 $$
-\large F_m(x) = F_{m-1}(x) + \arg\min_h \sum_{i=1}^n L(y_i, F_{m-1}(x_i) + h(x_i))
+\large \text{score}(q, d) = \sum_{t \in q} \text{tfidf}_{t,d}
 $$
 
-Jerome H. Friedman - **Gradient Boosting Step** (1999)
+Karen Spärck Jones - **TF-IDF Document Score** (1972)
 
 > [!NOTE]
-> The sequential update step in gradient boosting, adding weak learners to create a strong predictive model. [Read more](https://en.wikipedia.org/wiki/Gradient_boosting)
+> Calculates the total relevance score of a document for a specific multi-term query in Information Retrieval. [Read more](https://en.wikipedia.org/wiki/Tf%E2%80%93idf)
 
 
 
