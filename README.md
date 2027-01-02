@@ -15,13 +15,13 @@ Name, author, year, and purpose. Automatically. No manual work.
 ## Equation of the Day
 
 $$
-\large \text{score}(q, d) = \sum_{t \in q} \text{tfidf}_{t,d}
+\large \frac{dT}{dt} = -k(T - T_a)
 $$
 
-Karen Spärck Jones - **TF-IDF Document Score** (1972)
+Isaac Newton - **Newton's Law of Cooling** (1701)
 
 > [!NOTE]
-> Calculates the total relevance score of a document for a specific multi-term query in Information Retrieval. [Read more](https://en.wikipedia.org/wiki/Tf%E2%80%93idf)
+> States that the rate of heat loss of a body is directly proportional to the difference in the temperatures between the body and its surroundings. [Read more](https://en.wikipedia.org/wiki/Newton%27s_law_of_cooling)
 
 
 
